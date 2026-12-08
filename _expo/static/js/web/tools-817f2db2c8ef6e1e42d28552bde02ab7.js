@@ -1,0 +1,1 @@
+__d(function(t,e,i,a,s,l,r){s.exports={grammar:{title:"",tileSub:"",intro:[],items:[]},alphabet:{letters:[],digraphs:[]},spelling:{items:[]},variants:{items:[]},cando:[],places:[]}},1582,[]);
